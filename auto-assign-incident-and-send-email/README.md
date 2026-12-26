@@ -59,7 +59,7 @@ When a P4 incident is created:
 
 The following screenshots demonstrate the flow configuration and its execution result:
 
-- <img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/69e2da76-7b40-4fee-abb8-28c85171f184" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/69e2da76-7b40-4fee-abb8-28c85171f184" />
 
 
 ## 7. Tools Used
