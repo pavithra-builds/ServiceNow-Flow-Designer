@@ -47,7 +47,9 @@ Short Description: [Short Description]
 - Short Description
 
 ## 6.Screenshots
- blob:https://chatgpt.com/7c176369-c4f6-43f3-a6f8-c86ce3a18d8f
+
+ <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/852f4e0b-857a-4891-8d10-eadf700c87f7" />
+
  
 ## 7. Expected Result
 
