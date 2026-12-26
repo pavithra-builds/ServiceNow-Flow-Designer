@@ -115,7 +115,8 @@ When a Priority 2 Incident is created without selecting a service, the flow upda
 
 The following screenshot shows the flow configuration in ServiceNow Workflow Studio.
 
-![Service Owner Work Note Flow](images/service-owner-work-note.png)
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/97d6f135-e4df-4e20-a80a-10fb2ca2f189" />
+
 
 ## 9. Concepts Practiced
 
